@@ -69,8 +69,8 @@
 
 <!-- BEGIN GITHUB METRICS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/PULL_REQUESTS-40-FFFFFF?style=for-the-badge&labelColor=111111&color=FFFFFF" alt="40 authored pull requests" />
-  <img src="https://img.shields.io/badge/MERGED-31-FFFFFF?style=for-the-badge&labelColor=111111&color=FFFFFF" alt="31 merged pull requests" />
+  <img src="https://img.shields.io/badge/PULL_REQUESTS-41-FFFFFF?style=for-the-badge&labelColor=111111&color=FFFFFF" alt="41 authored pull requests" />
+  <img src="https://img.shields.io/badge/MERGED-32-FFFFFF?style=for-the-badge&labelColor=111111&color=FFFFFF" alt="32 merged pull requests" />
   <img src="https://img.shields.io/badge/OPEN-2-FFFFFF?style=for-the-badge&labelColor=111111&color=FFFFFF" alt="2 open pull requests" />
 </p>
 
