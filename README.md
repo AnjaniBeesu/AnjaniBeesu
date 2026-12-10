@@ -77,11 +77,11 @@
 ### GitHub statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AnjaniBeesu&show_icons=true&hide_rank=true&hide_border=true&include_all_commits=true&bg_color=111111&title_color=FFFFFF&text_color=DDDDDD&icon_color=FFFFFF" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnjaniBeesu&layout=compact&langs_count=20&hide_border=true&bg_color=111111&title_color=FFFFFF&text_color=DDDDDD" alt="Most-used programming languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=AnjaniBeesu&show_icons=true&hide_rank=true&hide_border=true&include_all_commits=true&bg_color=111111&title_color=FFFFFF&text_color=DDDDDD&icon_color=FFFFFF" alt="GitHub statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AnjaniBeesu&layout=compact&langs_count=20&hide_border=true&bg_color=111111&title_color=FFFFFF&text_color=DDDDDD" alt="Most-used programming languages" />
 </p>
 
-<sub>PR counts refresh automatically through GitHub Actions. Repository and language cards are provided by github-readme-stats.</sub>
+<sub>PR counts refresh automatically through GitHub Actions. Repository and language cards are provided by GitHub Stats Extended.</sub>
 <!-- END GITHUB METRICS -->
 
 ## 05 / Certification
